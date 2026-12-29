@@ -18,4 +18,4 @@ Full documented setup on my own domain: MX, SPF, DKIM and DMARC records publishe
 
 ---
 
-📫 **Contact:** [Email Me](mailto:hello@ezekielunuofin.online) | 
+📫 **Contact:** [Email Me](mailto:hello@ezekielunuofin.online)| 
