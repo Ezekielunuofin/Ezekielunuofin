@@ -7,6 +7,9 @@ Welcome to my security portfolio. Below are my featured enterprise lab implement
 
 ### 🛡️ Featured Security Projects
 
+* **[Email Security Proof of Work — SPF, DKIM & DMARC]**
+Full documented setup on my own domain: MX, SPF, DKIM and DMARC records published and verified live, Gmail authentication test showing SPF PASS, DKIM PASS, DMARC PASS, with DMARC staged safely from monitoring toward enforcement.
+
 * **[Active Directory Enterprise Hardening & Security Audit](https://github.com/ezebabs-tech/Active-Directory-Hardening-Lab.git)**  
   *Enterprise AD DS security deployment on Windows Server 2022 featuring 3-tier RBAC, GPO account lockout policies, LLMNR/NBT-NS mitigations, and Event ID 4625 telemetry auditing.*
 
